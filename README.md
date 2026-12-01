@@ -58,6 +58,7 @@ Proyek ini bertujuan untuk memprediksi harga penutupan (*Close price*) saham **P
 ```text
 ├── Predicting BBCA stock on 2nd December 2026.ipynb   # Jupyter Notebook lengkap (Data Loading, EDA, Decomposition, ARIMA Modeling)
 └── README.md                                          # Dokumentasi proyek
+```
 
 ## 👤 Author
 
