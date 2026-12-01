@@ -1,4 +1,4 @@
-# 📈 Prediksi Harga Saham PT Bank Central Asia Tbk (BBCA) 1 Hari ke Depan
+# 📈 Prediksi Harga Saham PT Bank Central Asia Tbk (BBCA) 1 Hari ke Depan via Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
