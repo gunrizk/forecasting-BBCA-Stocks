@@ -63,7 +63,7 @@ Proyek ini bertujuan untuk memprediksi harga penutupan (*Close price*) saham **P
 ## 👤 Author
 
 **Guntur Rizkiyana Muhammad**  
-*Hacktiv8 Graduate - CODA RMT 023*
+**Hacktiv8 Graduate - CODA RMT 023**
 *Aspiring Data Analyst & Data Engineer Enthusiast | Python • SQL • Machine Learning • Data Visualization*  
 * 🔗 LinkedIn: [Guntur Rizkiyana Muhammad](https://linkedin.com)
 * 💻 GitHub: [gunrizk](https://github.com/gunrizk?tab=repositories)
